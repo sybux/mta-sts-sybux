@@ -1,0 +1,5 @@
+version: STSv1
+mode: testing
+mx: *.mail.protection.outlook.com
+mx: *.mx.microsoft
+max_age: 86400
